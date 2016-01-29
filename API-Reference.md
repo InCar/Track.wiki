@@ -6,12 +6,13 @@
 登录
 
 POST DATA 示例
-```JSON
+```
 {
     name:"admin@test4s.com", // 用户名
     pwd:"7d1d8b1504f2bf1da3db3cb8751ec62f197aa124", // 密码的MD5形式
     agent:"InCarWebsite"  // 客户端的类型,可以是任意字符串
 }
+```
 
 成功后,会在HTTP头部返回一个名为token的cookie,其它API需要此cookie来验证权限
 ```
