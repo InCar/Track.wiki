@@ -15,7 +15,7 @@ POST DATA 示例
 ```
 
 成功后,会在HTTP头部返回一个名为token的cookie,其它API需要此cookie来验证权限
-```
+
 
 ## HTTP GET /wservice/logout
 注销,会清理掉名为token的cookie  
